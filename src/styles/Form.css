@@ -1,0 +1,29 @@
+label{
+    color :blue;
+}
+input{
+    width:200px;
+    height:30px;
+    margin-top:30px;
+    margin-left:20px;
+    border-radius:10px;
+}
+input:focus{
+    outline: none;
+}
+button{
+    width: 100px;
+    height: 40px;
+    background-color:skyblue;
+    color: red;
+    border-radius: 10px;
+    margin-left:170px;
+    margin-top:30px;
+}
+#age{
+    margin-left:60px;
+}
+.tables{
+    margin-top:200px;
+    margin-left: 300px;
+}

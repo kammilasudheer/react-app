@@ -1,0 +1,42 @@
+p{
+    color:green;
+    font-size:50px;
+    text-align: center;
+}
+body{
+    background-color: black;
+    margin: 0%;
+    padding: 0%;
+}
+.btn1{
+    width:150px;
+    height: 50px;
+    border-radius: 10px;
+    background-color:red;
+    margin-left: 30%;
+    margin-right: 10px;
+    font-size:15px;
+}
+.btn2{
+    width:150px;
+    height: 50px;
+    border-radius: 10px;
+    background-color:skyblue;
+    margin-right: 10px;
+    font-size:15px;
+}
+.btn3{
+    width:150px;
+    height: 50px;
+    border-radius: 10px;
+    background-color:orange;
+    font-size:15px;
+}
+.parent{
+    border: 2px solid white;
+    width: 800px;
+    height: 300px;
+    position: absolute;
+    top: 100px;
+    left:130px;
+}
